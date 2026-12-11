@@ -2,7 +2,7 @@
 
 **Sehaj Chawla** (Independent Researcher) · ORCID [0009-0009-6806-8566](https://orcid.org/0009-0009-6806-8566)
 
-<!-- DOI badge goes here once Zenodo has archived release v1.0.0 -->
+[![DOI](https://zenodo.org/badge/github/1492077673.svg)](https://doi.org/10.5281/zenodo.25076667)
 
 The white dwarf **WDJ223900.68+665500.58** (Gaia DR4 2212797391765189760; G = 19.20; 275 pc)
 faded by about 25% for six months in 2015 in Gaia DR4 epoch photometry. This repository shows
@@ -90,4 +90,4 @@ The analysis code was written with the assistance of a large language model (Cla
 The author verified the data, results and references.
 
 ## Citation
-See `CITATION.cff`. A Research Note of the AAS describing these results is in preparation.
+Please cite the Zenodo archive: Chawla, S. 2026, doi:[10.5281/zenodo.25076667](https://doi.org/10.5281/zenodo.25076667) (see `CITATION.cff`). A Research Note of the AAS describing these results is in preparation.

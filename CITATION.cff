@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 title: "WDJ223900.68+665500.58: a calcium-polluted white dwarf with a 2015 obscuration event (code and data)"
-message: "If you use this code or these results, please cite this release (see the Zenodo DOI in README.md)."
+message: "If you use this code or these results, please cite this Zenodo archive."
+doi: "10.5281/zenodo.25076667"
 type: software
 authors:
   - family-names: Chawla
