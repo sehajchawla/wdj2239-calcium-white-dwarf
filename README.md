@@ -80,6 +80,28 @@ ZTF J0328-1219 without prior input. `known.py` and `ztf.py` cross-match catalogu
 | `results/` | BP/RP depth measurements |
 | `figures/` | Figure and diagnostic plots |
 
+## v1.1 additions: search selection, vetting and SDSS-V crossmatch
+
+Reproduces the numbers in the Research Note (v5).
+
+selection/
+- `clean_sample_cut_statistics.parquet`: the 105,767 white-dwarf candidates with clean DR4 photometry
+  (HR-diagram selection, ipd_frac_multi_peak <= 5, not blended, phot_g_n_cal >= 200, G < 19.5,
+  phot_bp_n_contaminated_transits <= 5) with every statistic used by the cuts (scripts/rank.py):
+  low_tail, hi_tail, min_depth, max_excess, rel_mad and their magnitude-bin references mad_ref, lt_ref,
+  asym, dip_sig, min_asym, and the flags selA, selB.
+  selA = skewness < -1 & asym > 3 & dip_sig > 2; selB = skewness < -0.5 & min_asym > 10 & min_depth > 8 mad_ref.
+- `passing_final_cuts_157.csv`: the 157 clean sources with selA or selB.
+- `vetted_415.csv`: the 415 light curves vetted: all 157 above, plus 258 from looser, earlier
+  versions of the ranking. Verdicts from scripts/vet.py: no-dips, G-only-artefact (G dips without
+  BP/RP dimming), REAL-candidate.
+- `sdssv_snowwhite_x_dr4.csv`: SDSS-V DR19 Astra SnowWhite white dwarfs matched to the DR4 sample
+  within 1.5 arcsec: 8,053 matched, 5,730 with clean photometry ("clean" column), 4 of which pass
+  selA/selB (a CV, two photometric artefacts, and WDJ2239+6655).
+
+scripts/: selection, vetting, injection-recovery, final candidate cut, calcium calibration,
+accretion, grain size, recurrence and intra-visit analyses.
+
 ## Data credits
 This work uses data from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis
 Consortium, and from SDSS-V, Pan-STARRS1 and ZTF, obtained through the ESA Gaia archive, the SDSS
