@@ -1,6 +1,6 @@
 # WDJ223900.68+665500.58: a calcium-polluted white dwarf that faded by 25% in 2015
 
-**Sehaj Chawla** (Independent Researcher) · ORCID [0009-0009-6806-8566](https://orcid.org/0009-0009-6806-8566)
+**Sehaj Hitesh Chawla** (Independent Researcher) · ORCID [0009-0009-6806-8566](https://orcid.org/0009-0009-6806-8566)
 
 [![DOI](https://zenodo.org/badge/github/1492077673.svg)](https://doi.org/10.5281/zenodo.25076667)
 
@@ -90,4 +90,4 @@ The analysis code was written with the assistance of a large language model (Cla
 The author verified the data, results and references.
 
 ## Citation
-Please cite the Zenodo archive: Chawla, S. 2026, doi:[10.5281/zenodo.25076667](https://doi.org/10.5281/zenodo.25076667) (see `CITATION.cff`). A Research Note of the AAS describing these results is in preparation.
+Please cite the Zenodo archive: Chawla, S. H. 2026, doi:[10.5281/zenodo.25076667](https://doi.org/10.5281/zenodo.25076667) (see `CITATION.cff`). A Research Note of the AAS describing these results is in preparation.

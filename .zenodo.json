@@ -3,7 +3,7 @@
   "upload_type": "software",
   "description": "<p>Code and data showing that the white dwarf WDJ223900.68+665500.58 (Gaia DR4 2212797391765189760), which faded by about 25% for six months in 2015 in Gaia DR4 epoch photometry, is polluted by calcium. A public SDSS-V spectrum shows strong Ca II H and K absorption (EW(K) = 5.0 +/- 0.9 A) together with He I lines, making it a metal-polluted helium-atmosphere (DB(A)Z) white dwarf accreting planetary material. The release also contains tests excluding an instrumental origin for the Gaia dimming (12 field stars in the same transits, scan-angle test, independent BP/RP epoch spectra) and the colour of the dimming.</p><p>The 2015 event was first listed as a candidate in the public releases of C. Vander Galien (github.com/CraigVG/wd-fading-gaia-dr4) and C. Olafson (github.com/carson-olaf/gaia-dr4-deep-dimming), and the star was flagged as variable in Gaia DR3.</p>",
   "creators": [
-    {"name": "Chawla, Sehaj", "affiliation": "Independent Researcher", "orcid": "0009-0009-6806-8566"}
+    {"name": "Chawla, Sehaj Hitesh", "affiliation": "Independent Researcher", "orcid": "0009-0009-6806-8566"}
   ],
   "license": "MIT",
   "keywords": ["white dwarfs", "metal pollution", "planetary debris", "circumstellar dust", "Gaia DR4", "SDSS-V", "time-domain astronomy"],
