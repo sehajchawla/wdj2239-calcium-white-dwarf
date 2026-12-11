@@ -1,0 +1,5 @@
+__pycache__/
+plots/
+data/wd_sample.parquet
+data/wd_chunks/
+*.log
