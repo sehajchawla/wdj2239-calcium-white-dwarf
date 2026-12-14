@@ -1,61 +1,64 @@
-# WDJ223900.68+665500.58: a calcium-polluted white dwarf that faded by 25% in 2015
+# WDJ223900.68+665500.58: a calcium-polluted white dwarf with a six-month fade in Gaia DR4 photometry in 2015
 
 **Sehaj Hitesh Chawla** (Independent Researcher) · ORCID [0009-0009-6806-8566](https://orcid.org/0009-0009-6806-8566)
 
 [![DOI](https://zenodo.org/badge/github/1492077673.svg)](https://doi.org/10.5281/zenodo.25076667)
 
-The white dwarf **WDJ223900.68+665500.58** (Gaia DR4 2212797391765189760; G = 19.20; 275 pc)
-faded by about 25% for six months in 2015 in Gaia DR4 epoch photometry. This repository shows
-that **the star is polluted by calcium**: a public SDSS-V spectrum shows strong Ca II H and K
-absorption along with He I lines. It is a metal-polluted, helium-atmosphere (DB(A)Z) white dwarf
-that is accreting planetary material, which supports a planetary-debris origin for the 2015 event.
+Code and data for a Research Note of the AAS (Chawla, Vander Galien, Olafson & Wasserbaech, in
+preparation) on the white dwarf **WDJ223900.68+665500.58** (Gaia DR4 2212797391765189760; G = 19.20;
+275 pc). In Gaia DR4 epoch photometry it lost a median 26% of its flux for 185 days in 2015. Its SDSS-V
+spectra show Ca II H and K absorption, first reported publicly by H. Wasserbaech
+([skydex entry](https://github.com/macrogrants/skydex/blob/687b1f7c22b66ca8b932b7dc0509697aa92a2e23/findings/followups/gaia-dr4-5266565932888683904/j2239-calcium.md)).
+This repository tests the 2015 event and adds a calcium abundance and accretion rate.
 
 ![Light curve and spectrum](figures/rnaas_fig1.png)
 
 *(a) Pan-STARRS, Gaia DR4 G and ZTF, 2010-2025. (b) Gaia G, BP and RP in 2014.6-2016.6, with the
-median of 12 field stars measured in the same transits (grey). (c) SDSS-V spectrum showing Ca II
-K and H and He I lines.*
+median of 12 field stars measured in the same transits (grey). (c) SDSS-V spectrum (2022) showing
+Ca II K and H.*
 
 ## Results
 
-**Metal pollution (SDSS-V BOSS spectrum, 2022-11-16, one 900 s exposure, S/N ≈ 5)**
-- The fiber was 0.15″ from the star's Gaia position, and SDSS targeted it by this Gaia ID.
-- Ca II K: equivalent width 5.0 ± 0.9 Å (4.0-6.4 Å for different continuum and window choices;
-  errors scaled by 1.2 from a null test on line-free windows). Ca II H: 3.9 ± 0.9 Å, possibly
-  blended with H-epsilon. Lines at the stellar velocity (+17 km/s).
-- Interstellar Ca II K at 275 pc is expected to be ≲ 0.3 Å, an order of magnitude weaker.
-- He I 4471 and 5876 Å (3.7σ each), weak H-alpha (5.4 ± 1.8 Å), no H-beta.
-- The SDSS redshift pipeline's best template is a calcium white dwarf. The SDSS-V SnowWhite
-  classifier lists it only as an uncertain DB.
+**Calcium (SDSS-V BOSS spectra, 2022 November 14 and 2024 November 1, 900 s each, S/N ≈ 5)**
+- EW(Ca II K) = 4.8 ± 0.8 Å (2022) and 5.1 ± 0.8 Å (2024), consistent with Wasserbaech and unchanged
+  over two years. A shorter 2024 November 10 exposure (S/N ≈ 3, 2.6 ± 2.0 Å) is consistent but not used.
+- Interstellar Ca II K at 275 pc is expected to be ≲ 0.3 Å. H-beta is absent; He I 4471, 5876 Å and
+  H-alpha are marginal, so DBZ and DZ are both possible.
+- Calibrated against 113 polluted helium-atmosphere white dwarfs: log(Ca/He) ≈ -7.8 ± 1.4, dominated by
+  the temperature uncertainty. For steady accretion of bulk-Earth material this gives
+  5×10^7 - 4×10^10 g/s.
+- The calcium is consistent with accretion of planetary material. Two low-resolution spectra cannot
+  exclude circumstellar gas or an unresolved companion, and the link to the 2015 fade is not shown.
 
 **The 2015 dimming (Gaia DR4)**
-- At baseline in 2014.7-2015.0; 6% faint at 2015.17. All nine transits from 2015.27 to 2015.78
-  are 19-30% faint in G. 3.5% faint at 2015.89; at baseline for all later transits to 2019.6.
-- **Not instrumental:**
+- At baseline in 2014.7-2015.0; 6% faint at 2015.17. Nine transits from 2015 April 10 to October 12
+  have a median G flux loss of 26% (range 19-30%). 4% faint on 2015 November 22; at baseline in all
+  later transits to 2020 January.
+- Instrumental causes are disfavoured:
   - 12 field stars in the same transits have median relative flux 0.99-1.02.
   - Undimmed transits at the same scan angles as dimmed ones are at baseline.
   - Every dimmed transit has 8-9 CCD measurements and normal flags.
-  - The nearest Gaia source is 7.9″ away.
-- **Also seen in the separate BP/RP epoch spectra:** flux ratios 0.77 (BP) and 0.66 (RP).
-  Their ratio, 1.16 (95% range 0.91-1.40), excludes the reddening expected from
-  interstellar-like small dust grains, so the dimming is grey or slightly deeper in the red.
-- Pan-STARRS (2010-2014) and ZTF (2018-2025) show no comparable dimming.
+  - The nearest Gaia source (7.9″) is constant during the event.
+- BP and RP epoch spectra: median flux ratios 0.78 (BP) and 0.66 (RP), ratio 1.19 (95%: 0.91-1.35).
+  No significant reddening is detected, which disfavours small interstellar-like grains.
+- ATLAS (five frames on 2015 October 10 and 12) does not confirm the fade, so the event rests on Gaia
+  alone. Pan-STARRS (2010-2014) and ZTF (2018-2025) show no comparable dimming.
 
 ## Prior identifications
-- Gaia DR3 flagged the star as variable (Eyer et al. 2023), and VSX lists it as a white-dwarf
-  variable.
 - The 2015 event was first listed as a candidate in two public Gaia DR4 search releases:
   - C. Vander Galien, [wd-fading-gaia-dr4](https://github.com/CraigVG/wd-fading-gaia-dr4)
     (lead "L4")
   - C. Olafson, [gaia-dr4-deep-dimming](https://github.com/carson-olaf/gaia-dr4-deep-dimming)
     (Silver candidate #4)
-- We recovered it independently. The calcium pollution, the BP/RP colour, the scan-angle test
-  and the 12-field-star test are new here.
+- The Ca II absorption was first reported by H. Wasserbaech (skydex entry linked above).
+- Gaia DR3 flagged the star as variable (Eyer et al. 2023).
+- We recovered the event independently in our own search. The calcium abundance and accretion
+  rate, the BP/RP colour, the scan-angle and field-star tests and the ATLAS check are added here.
 
 ## Reproducing the results
 ```bash
 pip install -r requirements.txt
-python3 scripts/sdss_lines.py                                          # Ca II, He I, H equivalent widths
+python3 scripts/sdss_lines.py                                          # Ca II, He I, H equivalent widths (2022 spectrum)
 python3 scripts/field_check.py 2212797391765189760 data/field_c1.csv 2015.2 2015.85   # field-star test
 python3 scripts/scan_angle.py 2212797391765189760                      # scan-angle test
 python3 scripts/xp_epoch_ratio.py data/xp/c1_EPOCH_SPECTRUM_XP.ecsv 2015.2 2015.85 plots/xp_ratio   # BP/RP depths
