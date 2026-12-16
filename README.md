@@ -4,8 +4,8 @@
 
 [![DOI](https://zenodo.org/badge/github/1492077673.svg)](https://doi.org/10.5281/zenodo.25076667)
 
-Code and data for a Research Note of the AAS (Chawla, Vander Galien, Olafson & Wasserbaech, in
-preparation) on the white dwarf **WDJ223900.68+665500.58** (Gaia DR4 2212797391765189760; G = 19.20;
+Code and data for a Research Note of the AAS (Chawla, Vander Galien, Olafson & Wasserbaech,
+submitted to RNAAS) on the white dwarf **WDJ223900.68+665500.58** (Gaia DR4 2212797391765189760; G = 19.20;
 275 pc). In Gaia DR4 epoch photometry it lost a median 26% of its flux for 185 days in 2015. Its SDSS-V
 spectra show Ca II H and K absorption, first reported publicly by H. Wasserbaech
 ([skydex entry](https://github.com/macrogrants/skydex/blob/687b1f7c22b66ca8b932b7dc0509697aa92a2e23/findings/followups/gaia-dr4-5266565932888683904/j2239-calcium.md)).
@@ -115,4 +115,4 @@ The analysis code was written with the assistance of a large language model (Cla
 The author verified the data, results and references.
 
 ## Citation
-Please cite the Zenodo archive: Chawla, S. H. 2026, doi:[10.5281/zenodo.25076667](https://doi.org/10.5281/zenodo.25076667) (see `CITATION.cff`). A Research Note of the AAS describing these results is in preparation.
+Please cite the Zenodo archive: Chawla, S. H. 2026, doi:[10.5281/zenodo.25076667](https://doi.org/10.5281/zenodo.25076667) (see `CITATION.cff`). A Research Note of the AAS describing these results has been submitted to RNAAS.
